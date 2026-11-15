@@ -36562,7 +36562,7 @@
     "OceanFishingTime": null,
     "FruityVideo": null,
     "BiteTimeMin": 5.0,
-    "BiteTimeMax": 15.0
+    "BiteTimeMax": 16.0
   },
   {
     "ItemId": 30438,
@@ -39054,7 +39054,7 @@
     "OceanFishingTime": 0,
     "FruityVideo": null,
     "BiteTimeMin": 2.0,
-    "BiteTimeMax": 26.0
+    "BiteTimeMax": 94.0
   },
   {
     "ItemId": 32108,
@@ -57790,7 +57790,7 @@
     "OceanFishingTime": null,
     "FruityVideo": null,
     "BiteTimeMin": 6.0,
-    "BiteTimeMax": 19.0
+    "BiteTimeMax": 22.0
   },
   {
     "ItemId": 44338,
@@ -60461,7 +60461,7 @@
     "ALure": 0,
     "OceanFishingTime": null,
     "FruityVideo": "https://youtu.be/MsPSTfksVew",
-    "BiteTimeMin": 19.0,
+    "BiteTimeMin": 17.0,
     "BiteTimeMax": 22.0
   },
   {
