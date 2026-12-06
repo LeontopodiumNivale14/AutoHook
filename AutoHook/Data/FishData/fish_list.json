@@ -361,7 +361,7 @@
     "OceanFishingTime": null,
     "FruityVideo": null,
     "BiteTimeMin": 4.0,
-    "BiteTimeMax": 27.0
+    "BiteTimeMax": 29.0
   },
   {
     "ItemId": 4878,
@@ -54097,7 +54097,7 @@
     "OceanFishingTime": null,
     "FruityVideo": null,
     "BiteTimeMin": 5.0,
-    "BiteTimeMax": 24.0
+    "BiteTimeMax": 25.0
   },
   {
     "ItemId": 43730,
@@ -55232,7 +55232,7 @@
     "OceanFishingTime": null,
     "FruityVideo": null,
     "BiteTimeMin": 6.0,
-    "BiteTimeMax": 22.0
+    "BiteTimeMax": 24.0
   },
   {
     "ItemId": 43767,
@@ -55625,7 +55625,7 @@
     "OceanFishingTime": null,
     "FruityVideo": null,
     "BiteTimeMin": 9.0,
-    "BiteTimeMax": 24.0
+    "BiteTimeMax": 26.0
   },
   {
     "ItemId": 43780,
@@ -59697,7 +59697,7 @@
     "OceanFishingTime": 0,
     "FruityVideo": null,
     "BiteTimeMin": 2.0,
-    "BiteTimeMax": 19.0
+    "BiteTimeMax": 21.0
   },
   {
     "ItemId": 51230,
@@ -59833,7 +59833,7 @@
     "OceanFishingTime": 0,
     "FruityVideo": null,
     "BiteTimeMin": 2.0,
-    "BiteTimeMax": 16.0
+    "BiteTimeMax": 17.0
   },
   {
     "ItemId": 51234,
@@ -60771,7 +60771,7 @@
     "OceanFishingTime": null,
     "FruityVideo": "https://youtu.be/aB9r8BGOn7s",
     "BiteTimeMin": 20.0,
-    "BiteTimeMax": 28.0
+    "BiteTimeMax": 29.0
   },
   {
     "ItemId": 52012,
