@@ -3108,7 +3108,7 @@
     "OceanFishingTime": null,
     "FruityVideo": null,
     "BiteTimeMin": 6.0,
-    "BiteTimeMax": 28.0
+    "BiteTimeMax": 34.0
   },
   {
     "ItemId": 4957,
@@ -28316,7 +28316,7 @@
     "OceanFishingTime": null,
     "FruityVideo": null,
     "BiteTimeMin": 6.0,
-    "BiteTimeMax": 37.0
+    "BiteTimeMax": 41.0
   },
   {
     "ItemId": 27461,
@@ -49186,7 +49186,7 @@
     "OceanFishingTime": 3,
     "FruityVideo": null,
     "BiteTimeMin": 2.0,
-    "BiteTimeMax": 9.0
+    "BiteTimeMax": 12.0
   },
   {
     "ItemId": 40534,
